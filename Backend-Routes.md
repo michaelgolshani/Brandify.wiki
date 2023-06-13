@@ -18,12 +18,12 @@
 * /brand-boards/:userId - GET
 
 ###Products 
-/products - GET all products 
-/product/:id - GET
-/products/:id - POST
-/product/:id - DELETE
-/product/:id - PUT
-/products/:brandId - GET brand products
+* /products - GET all products 
+* /product/:id - GET
+* /products/:id - POST
+* /product/:id - DELETE
+* /product/:id - PUT
+* /products/:brandId - GET brand products
 
 
 ### Reviews
