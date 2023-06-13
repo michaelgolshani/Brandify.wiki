@@ -26,10 +26,10 @@
             * As a logged-in user, I want to be able to view a selection of the most recent brands.
                     * When I'm on the /username/brands page:
                          * I can view all of the brands that I have created.
-            * As a logged-in or logged-out user, I want to be able to view a specific brand.
+            *As a logged-in or logged-out user, I want to be able to view a specific brand.
                     * When I'm on the /brands/:id page:
                     * I can view the associated products connected to this brand.
-   * Updating Brands
+    * Updating Brands
            * As a logged-in user, I want to be able to edit my brand by clicking an Edit button associated with the brand anywhere that brand appears.
            * When I'm on the /username or /brands/:id pages:
                    * I can click "Edit" to make permanent changes to the brands I have posted.
