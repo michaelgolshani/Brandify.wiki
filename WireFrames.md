@@ -1,8 +1,11 @@
 
 Landing Page
-<img width="1352" alt="Screenshot 2023-06-13 at 9 47 53 AM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/68d8c09f-9bc3-41ba-9491-32e634a94ce8">
+<img width="1352" alt="Brandify-landing-page" src="https://github.com/michaelgolshani/Brandify/assets/115832336/3c596ba2-945b-4dac-95c4-9af25b62195f">
+
 
 Product Page
+<img width="1349" alt="Brandify-Product-page-looplassso" src="https://github.com/michaelgolshani/Brandify/assets/115832336/15e7a61b-e65a-45d3-8063-8868c8ddd286">
+
 <img width="1349" alt="Screenshot 2023-06-13 at 11 03 41 AM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/447b95fe-698a-4650-b5cd-a9b921bf82f4">
 <img width="1326" alt="Screenshot 2023-06-13 at 11 04 06 AM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/41975a28-be10-4acc-bdc2-3c1ed2b50a08">
 <img width="1337" alt="Screenshot 2023-06-13 at 1 19 30 PM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/3fac3037-2b52-47e9-938e-2391667d5e43">
