@@ -17,14 +17,24 @@
 * /brand-board/:id - PUT
 * /brand-boards/:userId - GET
 
-
 ###Products 
-/products
+/products - GET all products 
 /product/:id - GET
-/products - POST
+/products/:id - POST
 /product/:id - DELETE
 /product/:id - PUT
-/products/:userId - GET
+/products/:brandId - GET brand products
+
+### Ratings 
+* /rating/:id - GET
+* /productId/rating/ - POST
+
+### Reviews
+* /review/:id - GET
+* /review/:id - POST
+
+
+
 
 
 
