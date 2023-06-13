@@ -1,5 +1,6 @@
 ### Frontend Routes 
 
+### General Routes for all users
 * /discover - Brand page for all brands
 * / - landing page for Brandify 
 
