@@ -25,14 +25,14 @@
 /product/:id - PUT
 /products/:brandId - GET brand products
 
-### Ratings 
-* /rating/:id - GET
-* /productId/rating/ - POST
 
 ### Reviews
-* /review/:id - GET
-* /review/:id - POST
+* /product/review/:id - GET
+* /product/review/:id - POST
 
+### Cart
+*/cart/userId/new - POST
+*/cart/:userId/ edit - PUT
 
 
 
