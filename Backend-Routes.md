@@ -17,7 +17,7 @@
 * /brand-board/:id - PUT
 * /brand-boards/:userId - GET
 
-###Products 
+### Products 
 * /products - GET all products 
 * /product/:id - GET
 * /products/:id - POST
@@ -31,8 +31,8 @@
 * /product/review/:id - POST
 
 ### Cart
-*/cart/userId/new - POST
-*/cart/:userId/ edit - PUT
+* /cart/userId/new - POST
+* /cart/:userId/ edit - PUT
 
 
 
