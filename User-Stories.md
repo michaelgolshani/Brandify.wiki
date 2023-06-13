@@ -17,11 +17,13 @@
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
-### Create Brand
-    * As a logged-in user, I want to be able to create brands.
-           * When I'm on the /new-brand page:
-                 * I can write and create a new brand.
-                 * So that I can share new products with my friends.
+### Brands
+
+    * Create Brand
+           * As a logged-in user, I want to be able to create brands.
+                 * When I'm on the /new-brand page:
+                    * I can write and create a new brand.
+                    * So that I can share new products with my friends.
     * Viewing Brands
             * As a logged-in user, I want to be able to view a selection of the most recent brands.
                     * When I'm on the /username/brands page:
