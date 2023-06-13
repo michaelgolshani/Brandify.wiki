@@ -63,3 +63,19 @@
            * As a logged-in user, I want to be able to delete my products by clicking a Delete button associated with the product anywhere that product appears.
            * When I'm on the /username or /products/:id pages:
                     * I can click "Delete" to permanently remove a product I have posted.
+
+
+### Reviews
+    * Create Reviews
+            * As a logged-in user, I want to be able to create reviews on a product.
+                  * When I'm on the /new-product page:
+                           * I can write and create a new review.
+                           * I can delete a new review.
+                           
+     * Viewing Reviews
+           * As a logged-in or logged out user, I want to be able to view reviews on a product.
+                   * When I'm on the /username/products page:
+                         * I can view all of the reviews that I have created.
+           * As a logged-in or logged-out user, I want to be able to view a specific product.
+     * Deleting Reviews
+            * As a logged-in user, I want to be able to delete reviews on a product.
