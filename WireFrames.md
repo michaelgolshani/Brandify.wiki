@@ -5,8 +5,6 @@ Landing Page
 
 Product Page
 <img width="1349" alt="Brandify-Product-page-looplassso" src="https://github.com/michaelgolshani/Brandify/assets/115832336/15e7a61b-e65a-45d3-8063-8868c8ddd286">
-
-<img width="1349" alt="Screenshot 2023-06-13 at 11 03 41 AM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/447b95fe-698a-4650-b5cd-a9b921bf82f4">
 <img width="1326" alt="Screenshot 2023-06-13 at 11 04 06 AM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/41975a28-be10-4acc-bdc2-3c1ed2b50a08">
 <img width="1337" alt="Screenshot 2023-06-13 at 1 19 30 PM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/3fac3037-2b52-47e9-938e-2391667d5e43">
 
@@ -33,6 +31,10 @@ Cart Page
 <img width="556" alt="Screenshot 2023-06-13 at 12 13 48 PM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/715d0b6c-3f80-4215-a911-09e8b7faf1c9">
 
 <img width="1346" alt="Screenshot 2023-06-13 at 1 15 46 PM" src="https://github.com/michaelgolshani/Brandify/assets/115832336/60f182a4-2a82-4229-a6dc-271173534742">
+
+Add a Product Page
+<img width="1064" alt="Add-Product-Page" src="https://github.com/michaelgolshani/Brandify/assets/115832336/ddac54b3-f4ef-4d14-89f5-e8ebf7f15d0e">
+
 
 
 Footer
