@@ -79,3 +79,13 @@
            * As a logged-in or logged-out user, I want to be able to view a specific product.
      * Deleting Reviews
             * As a logged-in user, I want to be able to delete reviews on a product.
+
+### Cart
+
+    * Add to cart
+           * As a logged in user, I want to be able to create a cart that will have the products I want. 
+
+    * Update cart
+           * As a logged in user, I want to be able to update my cart. 
+
+
