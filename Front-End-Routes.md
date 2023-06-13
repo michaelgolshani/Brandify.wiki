@@ -27,12 +27,12 @@ Delete Brand Modal -delete a brand and associated products
 
 
 ### Products
-/products/:id - see a product 
-/product/new - create a new product
-/products/:id/edit - updated a product 
-/:brandname/products - see all products of a brand
-/discover - all brands that you want to search with their related products  -- WIP
-Product Delete Modal - delete a product
+* /products/:id - see a product 
+* /product/new - create a new product
+* /products/:id/edit - updated a product 
+* /:brandname/products - see all products of a brand
+* /discover - all brands that you want to search with their related products  -- WIP
+* Product Delete Modal - delete a product
 
 ### Cart
 /:username/cart - see your cart
