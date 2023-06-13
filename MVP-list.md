@@ -41,6 +41,17 @@ FauxBrandify, a Shopify clone, is a website for users to create products through
   * They can leave a rating, description, and their username 
 * Logged-in users can delete FauxReviews for a product. 
 
+### FauxCart
+* Logged in users can add a product to their cart
+* Logged in users can update their cart 
+
+
+
+###Bonus features
+
 ### FauxSearch
 * Users can search for a product they are looking for. 
 * Uses can search a vendor they are looking for. 
+
+### Amazon S3 bucket implementation
+* Users can upload an image to site without url 
