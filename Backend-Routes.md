@@ -11,14 +11,14 @@
 
 
 ### Brands
-* /brand-board/:id - GET
-* /brand-boards - POST
-* /brand-board/:id - DELETE
-* /brand-board/:id - PUT
-* /brand-boards/:userId - GET
+* /brand/:id - GET
+* /brand/:id - POST
+* /brand/:id - DELETE
+* /brand/:id - PUT
+* /brand/:userId - GET
 
 ### Products 
-* /products - GET all products 
+* /products/ - GET all products 
 * /product/:id - GET
 * /products/:id - POST
 * /product/:id - DELETE
@@ -31,7 +31,7 @@
 * /product/review/:id - POST
 
 ### Cart
-* /cart/userId/new - POST
+* /cart/:userId/new - POST
 * /cart/:userId/ edit - PUT
 
 
